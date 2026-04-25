@@ -1,0 +1,173 @@
+{
+  "material_name": [
+    "Test2",
+    "Test1",
+    "Test3",
+    "Test Both",
+    "Pipe Fittings & Door",
+    "Test",
+    "CPE",
+    "Pipe Fitings & Door",
+    "Ballpen",
+    "PVC",
+    "Calcium Carbonate",
+    "PVC Resin",
+    "Damage Door",
+    "Damage Pipe",
+    "DOP",
+    "PVC Compound",
+    "ABS White",
+    "Others Items"
+  ],
+  "seller_name": [
+    "Mpril",
+    "Mithun",
+    "Test",
+    "Reliable Logistics Services Ltd.",
+    "T.R Traders",
+    "MPRIL",
+    "W/H Shilpapark",
+    "Durable Plastic Limited",
+    "Brother's & Sons",
+    "Mariyam Transport",
+    "MPRIL",
+    "W/H Shilpapark",
+    "Reliable Logistics Services Ltd.",
+    "T.R Traders"
+  ],
+  "seller_address": [
+    "Shahpur, Madhabpur, Habiganj",
+    "Dhaka",
+    "Test",
+    "shahpur madhopur",
+    "CTG",
+    "Hazaribagh, Dhaka",
+    "Narshingdi",
+    "Chattagram",
+    "Shahpur, Madhabpur, Habiganj",
+    "CTG",
+    "Hazaribagh, Dhaka",
+    "Dhaka",
+    "Narshingdi"
+  ],
+  "driver_name": [
+    "Driver Name",
+    "Shimul",
+    "Test",
+    "Xyz",
+    "Biplaob",
+    "Mithu",
+    "Nur islam",
+    "arafat",
+    "Allauddin",
+    "Belal",
+    "Salim",
+    "Alamgir",
+    "Mikhail",
+    "Imran",
+    "Hasan",
+    "Selim",
+    "Taher",
+    "Salauddin"
+  ],
+  "truck_number": [
+    "DM TA 13-0070",
+    "D M DHA 12-4678",
+    "DM TA 12-3215",
+    "DM 123456",
+    "Test",
+    "dm-ta-22-0277",
+    "dm-u-14-3788",
+    "D M TA 15-9628",
+    "cm-ta-12-0648",
+    "CM TA 11-3161",
+    "DM AU 14-1452",
+    "DM MA 14-1462",
+    "DM TA 20-7436",
+    "DM U 14-3788",
+    "DM TA 13-2483",
+    "DM TA 13-8121",
+    "DM TA 24-4636",
+    "DM TA 13-2639",
+    "DM TA 13-8121",
+    "DM TA 11-9003"
+  ],
+  "customer_name": [
+    "Customer Name",
+    "M/S Jeniya Transport",
+    "Test",
+    "Matador",
+    "Shah Soleman Fateh gaji Transport",
+    "Mpril",
+    "MPRIL",
+    "New Jaman Transport",
+    "AJR Transport",
+    "SM TRANSPORT",
+    "M/S Meghla Transport",
+    "Khaja Goribe Newaz Paribahan",
+    "Shah Samed Lanta Transport",
+    "Bismillah Transport",
+    "W/H Shilpapark",
+    "New Farhan Transport",
+    "M/S Jatayat Transport"
+  ],
+  "customer_address": [
+    "Shahpur, Madhabpur, Habiganj",
+    "Jhenaidah",
+    "Dhaka",
+    "Test",
+    "Shahapur Madobpour",
+    "Bogura",
+    "Hazaribagh, Dhaka",
+    "W/H Shilpapark, Hazaribagh, Dhaka",
+    "Dakkshin Khan",
+    "Madhobodi",
+    "Madhabpur",
+    "Sylhet",
+    "Gazipur",
+    "Gopalganj",
+    "Kishoreganj",
+    "Madaripur",
+    "Manikganj",
+    "Munshiganj",
+    "Narayanganj",
+    "Narsingdi"
+  ],
+  "scale_charge": [
+    "100.0",
+    "100.00",
+    "0.0",
+    "00.00"
+  ],
+  "price_per_kg": [
+    "50.0",
+    "50.00",
+    "0.0",
+    "0.00"
+  ],
+  "reduction_percent": [
+    "2.0",
+    "2.00",
+    "0.0",
+    "0.00"
+  ],
+  "dust": [
+    "1.0",
+    "1.00",
+    "0.0",
+    "0.00"
+  ],
+  "quantity": [
+    "1000.0",
+    "1000.00"
+  ],
+  "quantity_unit": [
+    "kg"
+  ],
+  "challan_no": [
+    "12345"
+  ],
+  "note": [
+    "Sample template data"
+  ]
+}

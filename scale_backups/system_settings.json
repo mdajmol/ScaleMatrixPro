@@ -1,0 +1,52 @@
+{
+    "general": {
+        "app_title": "Scale Matrix Pro",
+        "company_name": "Your Company Name",
+        "language": "English",
+        "theme": "auto",
+        "auto_save": true,
+        "auto_save_interval": 5,
+        "confirm_exit": true,
+        "show_splash": true
+    },
+    "ui": {
+        "font_size": 11,
+        "font_family": "Segoe UI",
+        "show_tooltips": true,
+        "animation_enabled": true,
+        "grid_lines": false,
+        "high_contrast": false,
+        "toolbar_position": "top"
+    },
+    "data": {
+        "auto_backup": true,
+        "backup_interval": 24,
+        "max_backups": 10,
+        "csv_delimiter": ",",
+        "date_format": "DD:MM:YY",
+        "time_format": "24h",
+        "decimal_places": 2,
+        "thousands_separator": ","
+    },
+    "printing": {
+        "default_printer": "",
+        "paper_size": "A4",
+        "orientation": "portrait",
+        "margin_top": 10,
+        "margin_bottom": 10,
+        "margin_left": 10,
+        "margin_right": 10,
+        "include_header": true,
+        "include_footer": true,
+        "logo_enabled": false
+    },
+    "advanced": {
+        "debug_mode": false,
+        "log_level": "INFO",
+        "max_log_size": 10,
+        "auto_update": true,
+        "check_updates": true,
+        "enable_telemetry": false,
+        "enable_crash_reports": false
+    }
+}

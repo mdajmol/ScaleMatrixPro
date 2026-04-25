@@ -1,0 +1,49 @@
+[
+  {
+    "id": 1,
+    "name": "Administrators",
+    "role": "admin",
+    "permissions": [
+      "full_access",
+      "create_scale",
+      "edit_scale",
+      "delete_scale",
+      "view_reports",
+      "print_slip",
+      "manage_users",
+      "manage_groups",
+      "configure_scale",
+      "configure_email",
+      "view_dashboard",
+      "export_data"
+    ],
+    "description": "Full system access with all permissions",
+    "user_count": 1
+  },
+  {
+    "id": 2,
+    "name": "Operators",
+    "role": "operator",
+    "permissions": [
+      "create_scale",
+      "edit_scale",
+      "view_reports",
+      "print_slip",
+      "view_dashboard"
+    ],
+    "description": "Daily scale operations",
+    "user_count": 0
+  },
+  {
+    "id": 3,
+    "name": "Viewers",
+    "role": "viewer",
+    "permissions": [
+      "view_reports",
+      "view_scales",
+      "view_dashboard"
+    ],
+    "description": "Read-only access for monitoring",
+    "user_count": 0
+  }
+]

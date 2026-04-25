@@ -1,0 +1,32 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environment
+venv/
+env/
+ENV/
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+
+# Backup files
+scale_backups/*.old
+scale_backups/*.bak
+
+# Log files
+*.log
+
+# Email config (contains passwords)
+scale_data/email_config.json
+
+# System files
+Thumbs.db
+.DS_Store
+
+# Temporary files
+temp/
+*.tmp

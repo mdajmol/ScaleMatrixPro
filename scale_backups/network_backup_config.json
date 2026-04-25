@@ -1,0 +1,10 @@
+{
+    "network_share_enabled": true,
+    "network_path": "\\\\119.148.32.66\\it\\Backup\\Scale Matrix Pro v2",
+    "network_username": "ajmol",
+    "network_password": "FTPajm2022",
+    "auto_upload": true,
+    "retention_days_network": 30,
+    "max_network_backups": 5,
+    "last_modified": "2026-04-20 09:38:22"
+}

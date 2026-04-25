@@ -1,0 +1,55 @@
+scale_matrix_pro/
+├── 📁__pycache__/
+├── 📦 main.py                     # ✅ Main File
+├── 📁 core/                       # BRAIN - Core logic
+│   ├── 📁__pycache__/
+│   ├── app.py                     # ✅ THEME INTEGRATED (via dashboard)
+│   └── scale_parser.py            # No UI - No changes needed
+├── 📁 ui/                         # INTERFACE - What users see
+│   ├── 📁__pycache__/
+│   ├── dashboard.py               # ✅ THEME INTEGRATED (complete file)
+│   ├── database_backup.py         # ✅ THEME INTEGRATED (complete file)
+│   ├── login.py                   # ❌ NOT UPDATED YET
+│   ├── print_slip.py              # ✅ THEME INTEGRATED (complete file)
+│   ├── reports.py                 # ❌ NOT UPDATED YET
+│   ├── about.py
+│   ├── analytics_tool.py
+│   ├── calendar_tool.py
+│   ├── statistics_tool.py
+│   ├── user_manual.py
+│   ├── email_config.py            # ✅ THEME INTEGRATED (complete file)
+│   ├── new_scale_professional.py  # ✅ THEME INTEGRATED (complete file)
+│   ├── group_setup.py             # ✅ THEME INTEGRATED (complete file)
+│   ├── operator_management.py     # ✅ THEME INTEGRATED (complete file)
+│   ├── scale_configuration.py     # ✅ THEME INTEGRATED (complete file)
+│   ├── system_settings.py         # ✅ THEME INTEGRATED (complete file)
+│   ├── icon.png                   # No changes needed
+│   └── logo.png                   # No changes needed
+├── 📁 utils/                      # TOOLS - Background services
+│   ├── 📁__pycache__/
+│   ├── serial_com.py              # ⚠️ Only config path updated (Phase 1)
+│   ├── file_handlers.py           # No UI - No changes needed
+│   ├── helpers.py                 # No UI - No changes needed
+│   ├── arduino_parser.py
+│   ├── date_utils.py              # No UI - No changes needed
+│   ├── scale_simulator.py         # No UI - No changes needed
+│   ├── email_handler.py           # No UI - No changes needed
+│   └── theme_manager.py           # ✅ NEW FILE (central theme control)
+├── ⚙️ config.py                    # ✅ UPDATED (with centralized paths)
+├── requirements.txt                # No changes needed
+├── network_backup_config.json      # ✅ MOVED to scale_backups/
+├── scale_calibration.json          # ✅ MOVED to scale_backups/
+├── system_settings.json            # ✅ MOVED to scale_backups/
+├── cloud_backup_config.json        # ⚠️ Check if needed
+├── 📁scale_backups                # ✅ NEW CENTRAL LOCATION for configs
+│   ├── schedule.json              # Already here
+│   ├── network_backup_config.json # ✅ MOVED here
+│   ├── scale_calibration.json
+│   ├── scale_config.json          # ✅ MOVED here
+│   └── system_settings.json       # ✅ MOVED here
+└── 📁 scale_data/                  # Data files (unchanged)
+    ├── users.json                 # No changes
+    ├── groups.json                # No changes
+    ├── input_history.json         # No changes
+    ├── weighments.csv             # No changes
+    └── email_config.json          # No changes

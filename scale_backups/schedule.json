@@ -1,0 +1,13 @@
+{
+  "enabled": true,
+  "frequency": "Daily",
+  "time": "09:40",
+  "retention_days": 30,
+  "max_backups": 10,
+  "auto_upload": true,
+  "last_run": "2026-02-18 11:36:04",
+  "next_run": "2026-04-20 09:40",
+  "hour": "09",
+  "minute": "40",
+  "last_modified": "2026-04-20 09:38:28"
+}

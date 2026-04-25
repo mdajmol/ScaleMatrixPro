@@ -1,0 +1,7 @@
+
+```txt
+pyserial
+matplotlib
+pandas
+reportlab
+openpyxl

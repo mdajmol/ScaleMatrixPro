@@ -1,0 +1,14 @@
+{
+    "port": "COM5",
+    "baudrate": 9600,
+    "timeout": 1.0,
+    "arduino_auto_detect": true,
+    "data_format": "plain",
+    "read_interval": 0.2,
+    "unit": "kg",
+    "bytesize": 7,
+    "parity": "NONE",
+    "stopbits": 1,
+    "refresh_time": 0.2,
+    "last_modified": "2026-04-12 16:37:18"
+}
